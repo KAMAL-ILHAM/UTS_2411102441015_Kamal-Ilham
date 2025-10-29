@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS_Kamal Ilham_2411102441015</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="left-column">
+            <div class="box">
+                <h2>Input Data</h2>
+                <form id="dataForm">
+                    <div class="form-group">
+                        <label for="nama">NAMA LENGKAP</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="nim">NIM</label>
+                        <input type="text" id="nim" name="nim" placeholder="2411102441015" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="semester">SEMESTER</label>
+                        <input type="text" id="semester" name="semester" placeholder="1-8" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="prodi">PROGRAM STUDI</label>
+                        <select id="prodi" name="prodi" required>
+                            <option value="">-- Pilih --</option>
+                            <option value="Teknik Informatika">Teknik Informatika</option>
+                            <option value="Teknik Mesin">Teknik Mesin</option>
+                            <option value="Teknik Geologi">Teknik Geologi</option>
+                            <option value="Teknik Sipil">Teknik Sipil</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">EMAIL</label>
+                        <input type="email" id="email" name="email" placeholder="email@example.com" required>
+                    </div>
+                    
+                    <button type="submit" class="btn-kirim">Kirim Data</button>
+                    <p class="info-text">💡 Isi data Mahasiswa dengan benar</p>
+                </form>
+            </div>
+        </div>
+
+        <div class="right-column">
+            <div class="box info-pengirim">
+                <h2>Informasi Pengiriman</h2>
+                <h3> Apa yang terjadi saat Anda klik tombol "Kirim Data"?</h3>
+                <ul>
+                    <li>Data di tampilakn di Console</li>
+                    <li>Data disimpan di array</li>
+                    <li>Jumlah Data di-update</li>
+                    <li>Form akan kosong kemabali</li>
+                </ul>
+            </div>
+
+            <div class="box">
+                <h2>Tabel Mahasiswa</h2>
+                <table class="tabel-mahasiswa">
+                    <thead>
+                        <tr>
+                            <th>NO</th>
+                            <th>NAMA</th>
+                            <th>INFO</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabelBody">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

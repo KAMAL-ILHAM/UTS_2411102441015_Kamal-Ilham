@@ -1,0 +1,169 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.left-column {
+    flex: 1; 
+}
+
+.right-column {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.box {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    margin-top: 0;
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+.btn-kirim {
+    width: 100%;
+    padding: 12px;
+    background-color: #301934; 
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+.info-text {
+    background-color: #f9f9f9; 
+    border-left: 5px solid #301934; 
+    padding: 15px; 
+    margin-top: 20px; 
+    border-radius: 4px; 
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05); 
+    color: #555;
+    font-size: 0.9em;
+    text-align: left; 
+}
+
+.info-pengirim h3 {
+    font-size: 1.1em;
+    color: #444;
+    margin-top: -5px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.info-pengirim ul {
+    background-color: #f9f9f9; 
+    border-left: 5px solid #301934; 
+    padding: 15px; 
+    margin-top: 10px; 
+    margin-bottom: 0; 
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    color: #555;
+    font-size: 0.9em;
+    list-style-type: none; 
+}
+
+.info-pengirim li {
+    margin-bottom: 10px; 
+    padding-left: 25px; 
+    position: relative; 
+    line-height: 1.4; 
+}
+
+.info-pengirim li::before {
+    font-family: "Font Awesome 6 Free"; 
+    content: "\f00c"; 
+    font-weight: 900; 
+    color: #301934; 
+    
+    position: absolute; 
+    left: 0; 
+    top: 2px; 
+}
+
+.info-pengirim li:last-child {
+    margin-bottom: 0;
+}
+
+.tabel-mahasiswa {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.tabel-mahasiswa th,
+.tabel-mahasiswa td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: left;
+    vertical-align: top; 
+}
+
+.tabel-mahasiswa thead {
+    background-color: #f9f9f9;
+}
+
+.tabel-mahasiswa th {
+    font-weight: bold;
+    color: #333;
+}
+
+.tabel-mahasiswa tbody tr:nth-child(even) {
+    background-color: #fdfdfd;
+}
+
+.tabel-mahasiswa td:nth-child(3) div {
+    padding-bottom: 4px; 
+    border-bottom: 1px solid #eee; 
+    margin-bottom: 8px; 
+}
+
+.tabel-mahasiswa td:nth-child(3) div:last-child {
+    margin-bottom: 0; 
+}
+
+.tabel-mahasiswa td:nth-child(3) strong {
+    display: inline-block; 
+    width: 95px; 
+    font-weight: bold; 
+}
